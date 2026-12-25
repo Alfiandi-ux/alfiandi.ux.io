@@ -1,0 +1,14 @@
+{
+  "name": "alfiandi-ux-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portofolio pribadi statis bertema liquid glass — dihosting di Cloudflare Pages",
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "cf:login": "node tools/cf-login.mjs",
+    "deploy": "node tools/cf-deploy.mjs"
+  },
+  "devDependencies": {
+    "@noble/hashes": "^1.8.0"
+  }
+}

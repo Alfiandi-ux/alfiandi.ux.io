@@ -126,6 +126,24 @@ Token desain ada di bagian atas `css/styles.css`:
 }
 ```
 
+## Deploy ke Cloudflare Pages
+
+Situs ini di-deploy ke **Cloudflare Pages** (proyek `alfiandi-ux-io`, branch produksi `main`) memakai Direct Upload API, karena `wrangler` tidak bisa jalan di Termux/Android (`workerd` belum mendukung `android-arm64`).
+
+```bash
+npm install          # sekali saja, memasang @noble/hashes untuk hash aset
+npm run cf:login     # login OAuth Cloudflare sekali; token disimpan di ~/.config/cloudflare/oauth.json
+npm run deploy       # unggah situs ke Cloudflare Pages
+```
+
+Atau langsung pakai API token tanpa login OAuth:
+
+```bash
+CLOUDFLARE_API_TOKEN=... CLOUDFLARE_ACCOUNT_ID=... npm run deploy
+```
+
+Setelah deploy, situs tayang di <https://alfiandi-ux-io.pages.dev>. Untuk deploy otomatis setiap `git push`, buka dashboard Cloudflare → **Workers & Pages** → proyek `alfiandi-ux-io` → **Settings** → **Builds & deployments** → hubungkan repositori GitHub `Alfiandi-ux/alfiandi.ux.io` (build command kosong, output directory `/`).
+
 ## Catatan
 
 - Semua foto saat ini adalah **foto stok placeholder** dari Unsplash dan Wikimedia Commons. Ganti dengan foto pribadi sebelum publikasi.
