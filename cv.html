@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Curriculum vitae Raka Pratama — Lead Product Designer dan creative developer berbasis di Bandung, Indonesia.">
+  <meta name="theme-color" content="#07080d">
+  <meta property="og:title" content="CV — Raka Pratama">
+  <meta property="og:description" content="Pengalaman, pendidikan, dan keahlian Raka Pratama.">
+  <meta property="og:image" content="assets/images/profile.jpg">
+  <title>CV — Raka Pratama</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/cv.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb--violet"></span>
+    <span class="orb orb--cyan"></span>
+    <span class="orb orb--rose"></span>
+    <span class="orb orb--amber"></span>
+    <div class="ambient__mesh"></div>
+    <div class="ambient__grain"></div>
+  </div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav glass" aria-label="Navigasi utama">
+      <a class="brand" href="index.html" aria-label="Raka Pratama — kembali ke beranda">
+        <span class="brand__orb" aria-hidden="true"></span>
+        <span class="brand__text">raka<span>.</span></span>
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="index.html#tentang">Tentang</a>
+        <a href="index.html#karya">Karya</a>
+        <a href="cv.html" class="is-active" aria-current="page">CV</a>
+        <a href="blog.html">Blog</a>
+        <a href="index.html#kontak">Kontak</a>
+      </div>
+      <div class="nav__actions">
+        <a class="status-pill" href="index.html#kontak">
+          <span class="status-pill__dot" aria-hidden="true"></span>
+          <span>Terbuka untuk proyek</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Buka menu navigasi">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="cv-page">
+    <section class="cv-hero">
+      <div class="container">
+        <div class="cv-head">
+          <div class="cv-head__identity">
+            <div class="cv-avatar">
+              <img src="assets/images/profile.jpg" alt="Potret Raka Pratama" width="1000" height="1500">
+            </div>
+            <div>
+              <p class="kicker" style="margin-bottom: 14px;"><span>CV</span> Curriculum vitae · 2026</p>
+              <h1 class="cv-name">Raka <em>Pratama</em></h1>
+              <p class="cv-role">Lead Product Designer · Creative Developer</p>
+            </div>
+          </div>
+          <div class="cv-actions">
+            <button class="btn btn--ghost" id="printCv" type="button">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="7" y="14" width="10" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span>Cetak</span>
+            </button>
+            <a class="btn btn--primary" href="assets/cv.pdf" download>
+              <span class="btn__icon btn__icon--plain" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span>Unduh PDF</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="cv-sheet glass reveal" style="--delay: .06s">
+          <div class="cv-grid">
+            <aside class="cv-sidebar">
+              <div class="cv-section">
+                <div class="cv-section__head">
+                  <h2>Profil</h2>
+                  <span>01</span>
+                </div>
+                <p class="cv-summary">
+                  Product designer dengan pengalaman delapan tahun dalam membangun produk digital
+                  dari strategi hingga peluncuran. Saya bekerja di titik temu desain, sistem, dan
+                  kode — menerjemahkan masalah kompleks menjadi pengalaman yang jernih, hangat,
+                  dan terasa manusiawi.
+                </p>
+              </div>
+
+              <div class="cv-section" style="margin-top: 34px;">
+                <div class="cv-section__head">
+                  <h2>Kontak</h2>
+                  <span>02</span>
+                </div>
+                <div class="cv-contact-list">
+                  <a href="mailto:hello@rakapratama.studio"><span>hello@rakapratama.studio</span><small>Email</small></a>
+                  <a href="tel:+6281234567890"><span>+62&nbsp;812&nbsp;3456&nbsp;7890</span><small>Telepon</small></a>
+                  <span><span>Bandung, Indonesia</span><small>Lokasi</small></span>
+                  <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer noopener"><span>linkedin.com/in/rakapratama</span><small>LinkedIn</small></a>
+                  <a href="https://www.instagram.com/" target="_blank" rel="noreferrer noopener"><span>@rakapratama</span><small>Instagram</small></a>
+                </div>
+              </div>
+
+              <div class="cv-section" style="margin-top: 34px;">
+                <div class="cv-section__head">
+                  <h2>Pendidikan</h2>
+                  <span>03</span>
+                </div>
+                <div class="cv-role-item" style="grid-template-columns: 1fr; gap: 3px; padding-top: 0;">
+                  <div class="cv-role-item__date">2014 — 2018</div>
+                  <div>
+                    <h3>S1 Desain Komunikasi Visual</h3>
+                    <p>Institut Teknologi Bandung. Fokus pada desain interaksi, tipografi, dan media digital.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cv-section" style="margin-top: 34px;">
+                <div class="cv-section__head">
+                  <h2>Keahlian</h2>
+                  <span>04</span>
+                </div>
+                <div class="cv-skill-grid">
+                  <span>Product Strategy <i></i></span>
+                  <span>UI / UX Design <i></i></span>
+                  <span>Design Systems <i></i></span>
+                  <span>Prototyping <i></i></span>
+                  <span>Interaction Design <i></i></span>
+                  <span>Front-end <i></i></span>
+                  <span>Art Direction <i></i></span>
+                  <span>Motion Design <i></i></span>
+                  <span>User Research <i></i></span>
+                  <span>Workshop Facilitation <i></i></span>
+                </div>
+              </div>
+
+              <div class="cv-section" style="margin-top: 34px;">
+                <div class="cv-section__head">
+                  <h2>Alat</h2>
+                  <span>05</span>
+                </div>
+                <div class="tag-row">
+                  <span class="tag">Figma</span>
+                  <span class="tag">React</span>
+                  <span class="tag">TypeScript</span>
+                  <span class="tag">GSAP</span>
+                  <span class="tag">Framer</span>
+                  <span class="tag">Webflow</span>
+                  <span class="tag">Blender</span>
+                  <span class="tag">Lightroom</span>
+                </div>
+              </div>
+
+              <div class="cv-section" style="margin-top: 34px;">
+                <div class="cv-section__head">
+                  <h2>Bahasa</h2>
+                  <span>06</span>
+                </div>
+                <div class="cv-mini-grid">
+                  <p><strong>Indonesia</strong><br>Native</p>
+                  <p><strong>Inggris</strong><br>Profesional</p>
+                </div>
+              </div>
+            </aside>
+
+            <div class="cv-main">
+              <div class="cv-section">
+                <div class="cv-section__head">
+                  <h2>Pengalaman</h2>
+                  <span>07</span>
+                </div>
+
+                <article class="cv-role-item">
+                  <div class="cv-role-item__date">2023 — kini</div>
+                  <div>
+                    <h3>Lead Product Designer <span>— Studio Awan</span></h3>
+                    <p>Memimpin arah desain untuk produk fintech dan cultural platform, dari discovery sampai peluncuran.</p>
+                    <ul>
+                      <li>Membangun dan mengelola design system lintas tiga produk dengan 120+ komponen.</li>
+                      <li>Memimpin tim lintas fungsi berisi 6 desainer, 9 engineer, dan 2 researcher.</li>
+                      <li>Meningkatkan completion rate onboarding sebesar 34% melalui riset dan iterasi alur.</li>
+                    </ul>
+                  </div>
+                </article>
+
+                <article class="cv-role-item">
+                  <div class="cv-role-item__date">2020 — 2023</div>
+                  <div>
+                    <h3>Senior UI/UX Designer <span>— Karsa Labs</span></h3>
+                    <p>Merancang pengalaman untuk produk B2B dan consumer, dengan fokus pada sistem dan aksesibilitas.</p>
+                    <ul>
+                      <li>Menyusun ulang arsitektur informasi platform analitik yang dipakai 40.000+ pengguna.</li>
+                      <li>Memimpin 20+ sesi riset pengguna dan usability testing di lima kota.</li>
+                      <li>Menjadi penghubung antara tim desain dan engineering untuk kualitas implementasi.</li>
+                    </ul>
+                  </div>
+                </article>
+
+                <article class="cv-role-item">
+                  <div class="cv-role-item__date">2018 — 2020</div>
+                  <div>
+                    <h3>Front-end Developer <span>— Ruang Digital</span></h3>
+                    <p>Membangun website dan aplikasi web untuk brand, lembaga budaya, dan startup tahap awal.</p>
+                    <ul>
+                      <li>Mengembangkan 18 situs dengan fokus pada performa, aksesibilitas, dan motion.</li>
+                      <li>Menerjemahkan desain menjadi komponen reusable dan dokumentasi internal.</li>
+                    </ul>
+                  </div>
+                </article>
+              </div>
+
+              <div class="cv-section">
+                <div class="cv-section__head">
+                  <h2>Proyek pilihan</h2>
+                  <span>08</span>
+                </div>
+                <div class="cv-mini-grid">
+                  <div>
+                    <p><strong>Loka Finance</strong><br>Product design lead untuk aplikasi investasi ritel. Riset, strategi, design system, dan peluncuran.</p>
+                  </div>
+                  <div>
+                    <p><strong>Ruang Baca</strong><br>Platform kurasi buku independen. Identitas digital, pengalaman membaca, dan sistem konten.</p>
+                  </div>
+                  <div>
+                    <p><strong>Awan Studio</strong><br>Website studio arsitektur dengan pengalaman visual berbasis gerak dan fotografi.</p>
+                  </div>
+                  <div>
+                    <p><strong>Pasar Pagi</strong><br>Inisiatif digital untuk UMKM lokal. Desain layanan, riset lapangan, dan prototipe.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cv-section">
+                <div class="cv-section__head">
+                  <h2>Pengakuan</h2>
+                  <span>09</span>
+                </div>
+                <div class="cv-mini-grid">
+                  <ul>
+                    <li>Gold — Indonesia Design Award, 2025</li>
+                    <li>Finalist — Asia Digital Craft, 2024</li>
+                    <li>Speaker — UX Indonesia Conference, 2024</li>
+                  </ul>
+                  <ul>
+                    <li>Judge — Bandung Design Week, 2023</li>
+                    <li>Featured — Behance Graphic Design, 2022</li>
+                    <li>Mentor — Skilvul Design Mentorship, 2021</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="cv-footnote">
+                <span>Referensi tersedia atas permintaan.</span>
+                <a href="index.html">rakapratama.studio <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <a class="brand brand--footer" href="index.html" aria-label="Raka Pratama — kembali ke beranda">
+        <span class="brand__orb" aria-hidden="true"></span>
+        <span class="brand__text">raka<span>.</span></span>
+      </a>
+      <p class="footer-note">Dirancang dengan rasa, dibangun dengan sengaja.<br>© <span id="year">2026</span> Raka Pratama. Semua hak dilindungi.</p>
+      <div class="footer-links">
+        <a href="index.html#karya">Karya</a>
+        <a href="assets/cv.pdf" download>CV</a>
+        <a href="blog.html">Blog</a>
+        <a href="index.html#kontak">Kontak</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

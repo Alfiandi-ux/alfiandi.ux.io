@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kumpulan tulisan Raka Pratama tentang desain, proses kreatif, kota, dan perjalanan karier.">
+  <meta name="theme-color" content="#07080d">
+  <meta property="og:title" content="Catatan — Raka Pratama">
+  <meta property="og:description" content="Tulisan tentang desain, proses, kota, dan hal-hal yang sering terlewat.">
+  <meta property="og:image" content="assets/images/blog-design.jpg">
+  <title>Catatan — Raka Pratama</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/articles.js" defer></script>
+  <script src="js/blog.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb--violet"></span>
+    <span class="orb orb--cyan"></span>
+    <span class="orb orb--rose"></span>
+    <span class="orb orb--amber"></span>
+    <div class="ambient__mesh"></div>
+    <div class="ambient__grain"></div>
+  </div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav glass" aria-label="Navigasi utama">
+      <a class="brand" href="index.html" aria-label="Raka Pratama — kembali ke beranda">
+        <span class="brand__orb" aria-hidden="true"></span>
+        <span class="brand__text">raka<span>.</span></span>
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="index.html#tentang">Tentang</a>
+        <a href="index.html#karya">Karya</a>
+        <a href="index.html#cv">CV</a>
+        <a href="blog.html" class="is-active" aria-current="page">Blog</a>
+        <a href="index.html#kontak">Kontak</a>
+      </div>
+      <div class="nav__actions">
+        <a class="status-pill" href="index.html#kontak">
+          <span class="status-pill__dot" aria-hidden="true"></span>
+          <span>Terbuka untuk proyek</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Buka menu navigasi">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="archive-page">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker reveal"><span>04</span> Catatan</p>
+        <h1 class="section-title reveal" style="--delay: .06s">Tulisan dari<br><em>pinggir layar.</em></h1>
+        <div class="page-hero__bottom">
+          <p class="section-intro reveal" style="--delay: .1s">
+            Tentang desain, proses, kota, dan hal-hal kecil yang sering terlewat
+            ketika kita terlalu sibuk membuat segalanya cepat.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 20px;" aria-labelledby="archiveTitle">
+      <div class="container">
+        <div class="section-head" style="margin-bottom: 36px;">
+          <div class="reveal">
+            <p class="kicker" style="margin-bottom: 0;"><span id="archiveCount">4</span> tulisan</p>
+            <h2 class="section-title section-title--sm" id="archiveTitle">Semua catatan.</h2>
+          </div>
+          <div class="section-aside reveal">
+            <div class="filter" role="group" aria-label="Filter kategori tulisan" id="archiveFilters">
+              <button class="filter__btn is-active" type="button" data-filter="all" aria-pressed="true">Semua</button>
+              <button class="filter__btn" type="button" data-filter="desain" aria-pressed="false">Desain</button>
+              <button class="filter__btn" type="button" data-filter="proses" aria-pressed="false">Proses</button>
+              <button class="filter__btn" type="button" data-filter="catatan" aria-pressed="false">Catatan</button>
+              <button class="filter__btn" type="button" data-filter="karier" aria-pressed="false">Karier</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="archive-grid" id="archiveGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 30px;">
+      <div class="container">
+        <div class="contact-panel glass" style="grid-template-columns: 1fr; padding: clamp(30px, 5vw, 54px);">
+          <div class="contact-copy reveal" style="max-width: 760px;">
+            <p class="kicker kicker--light"><span>✳</span> Tetap terhubung</p>
+            <h2 class="contact-title" style="font-size: clamp(2.2rem, 4vw, 3.5rem);">Sesekali saya menulis hal yang tidak masuk ke portofolio.</h2>
+            <p class="contact-lede">Kalau kamu ingin berdiskusi tentang salah satu tulisan, atau punya pertanyaan yang tidak sempat saya jawab di sini, kirim email saja.</p>
+            <div class="resume-actions">
+              <a class="btn btn--primary" href="index.html#kontak">
+                <span>Mulai percakapan</span>
+                <span class="btn__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </a>
+              <a class="btn btn--ghost" href="mailto:hello@rakapratama.studio">hello@rakapratama.studio</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <a class="brand brand--footer" href="index.html" aria-label="Raka Pratama — kembali ke beranda">
+        <span class="brand__orb" aria-hidden="true"></span>
+        <span class="brand__text">raka<span>.</span></span>
+      </a>
+      <p class="footer-note">Dirancang dengan rasa, dibangun dengan sengaja.<br>© <span id="year">2026</span> Raka Pratama. Semua hak dilindungi.</p>
+      <div class="footer-links">
+        <a href="index.html#karya">Karya</a>
+        <a href="assets/cv.pdf" download>CV</a>
+        <a href="blog.html">Blog</a>
+        <a href="index.html#kontak">Kontak</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
