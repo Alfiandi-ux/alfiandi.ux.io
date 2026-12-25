@@ -200,6 +200,12 @@ async function ensureProject(token, accountId) {
   return { project, created: true };
 }
 
+// `project.subdomain` dari API sudah berbentuk "nama.pages.dev".
+function projectUrl(project) {
+  const sub = project.subdomain || `${project.name}.pages.dev`;
+  return `https://${sub.endsWith(".pages.dev") ? sub : `${sub}.pages.dev`}`;
+}
+
 function contentTypeFor(name) {
   return MIME[path.extname(name).toLowerCase()] || "application/octet-stream";
 }
@@ -310,7 +316,7 @@ async function main() {
   log(`Akun Cloudflare: ${accountId}`);
 
   const { project, created } = await ensureProject(apiToken, accountId);
-  log(`${created ? "Proyek Pages dibuat" : "Memakai proyek Pages"}: ${project.name} (${project.subdomain}.pages.dev)`);
+  log(`${created ? "Proyek Pages dibuat" : "Memakai proyek Pages"}: ${project.name} (${projectUrl(project)})`);
 
   const files = await collectFiles(args.dir);
   if (!files.some((f) => f.name === "index.html")) {
@@ -328,7 +334,7 @@ async function main() {
   log(`URL deployment : ${deployment.url}`);
   if (deployment.aliases?.length) log(`Alias          : ${deployment.aliases.join(", ")}`);
   const isProduction = deployment.environment === "production" || args.branch === project.production_branch;
-  log(`URL produksi   : https://${project.subdomain}.pages.dev`);
+  log(`URL produksi   : ${projectUrl(project)}`);
 
   const finalState = await waitForDeployment(accountId, deployment.id);
   log(finalState ? "Status         : sukses (live)" : "Status         : masih diproses, cek dashboard Cloudflare");
